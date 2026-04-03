@@ -1,0 +1,1 @@
+<h1>Welcome to our webstite {{config("app.name")}}</h1>
